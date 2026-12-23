@@ -1,68 +1,42 @@
-# 🌌 探索者 ngaodut 的数字宇宙
+<div align="center">
 
-## 👋 来自知识星河的问候
-你好！我是 **ngaodut**，一位深耕于光学与量子世界的探索者。在这片充满奥秘的知识宇宙中，我以代码为舟，以理论为帆，不断探索微观世界的奇妙规律，用技术揭开光学与量子力学的神秘面纱 。
+<img src="./assets/entropy.svg" width="100%" alt="Entropy — Somewhere between zero and infinity." />
 
-## 🔭 兴趣焦点：光学与量子世界的深度探索
-我的研究核心聚焦于 **光学** 与 **量子力学** 领域。在光学的世界里，光的干涉、衍射现象如同大自然谱写的美妙诗篇；而量子力学中微观粒子的奇特行为，更是颠覆了我们对世界的传统认知。
+*In a universe of uncertainty, elegance is a form of resistance.*
 
-其中，**TDDFT（含时密度泛函理论）** 是我重要的研究工具，它能精准模拟分子和材料在外界扰动下的电子结构动态变化，帮助我在光与物质相互作用、新型光电器件开发等方向不断突破。
+<sub><code>01</code>　CURIOSITY　　 /　　 <code>02</code>　CHAOS　　 /　　 <code>03</code>　CREATION</sub>
 
-```mermaid
-pie
-    title 我的研究领域占比
-    "光学研究" : 40
-    "量子力学理论" : 40
-    "TDDFT技术应用" : 20
+</div>
+
+<br>
+
+#### `~/philosophy`
+
+```python
+while consciousness:
+    observe()
+    question_everything()
+    embrace_uncertainty()
+    create()
 ```
 
-## 🌱 成长进行时：多维度的探索之路
-在科研与技术学习的道路上，我始终保持着积极探索的姿态。一方面，深入钻研光学与量子力学的理论知识，不断夯实学术基础；另一方面，熟练运用Python等编程语言，借助TDDFT相关计算软件和工具，将理论转化为实际的研究成果 。
+#### `~/principles`
 
-```mermaid
-gantt
-    title 学习研究进度甘特图
-    dateFormat  YYYY-MM-DD
-    section 学习阶段
-    光学与量子力学理论学习      :done, 2023-01-01, 2023-06-30
-    TDDFT方法掌握      :done, 2023-07-01, 2024-03-31
-    Python编程与科研工具开发   :active, 2024-04-01, 2024-12-31
-    前沿课题研究与成果产出     :         2025-01-01, 2025-06-30
-```
+> Reduce the noise. Keep the signal.<br>
+> Hold every model lightly.<br>
+> Stay curious. Stay invisible.
 
-## 🤝 期待与你携手同行
-独行快，众行远！我热切期待与志同道合的伙伴们在 **光学模拟项目**、**量子计算开发**、**TDDFT算法优化** 等领域展开深度合作。无论是攻克复杂的理论难题，还是开发更高效的计算工具，我相信思维的碰撞能擦出最耀眼的火花。
+#### `~/universe`
 
-如果你对以下方向感兴趣，欢迎随时联系我：
-- **光学模拟**：光与纳米结构相互作用、新型光学器件设计
-- **量子计算**：量子算法开发、量子态模拟
-- **TDDFT技术**：算法改进、软件优化与应用拓展
+$$
+i\hbar\frac{\partial}{\partial t}|\Psi(t)\rangle
+=\hat{H}|\Psi(t)\rangle
+$$
 
-## 📮 沟通桥梁：随时畅聊
-如果你也对光学与量子领域充满热情，或是有合作的想法，欢迎随时通过 **gndut@outlook.com** 与我取得联系。无论是探讨学术问题，还是交流项目经验，我都期待与你展开一场精彩的对话！
+<div align="center">
 
-## ✨ 知识宝藏：在线文档库
-千万不要错过我的 **[在线文档库](https://www.blgxwk.blog/)**！这里是我精心搭建的知识家园，不仅有 **光学与量子力学学习笔记**、**TDDFT技术详解**、**Python科研编程实践心得**，还有 **各类科研工具使用指南**。每一篇文档都是我知识积累的结晶，涵盖从基础概念到前沿应用的丰富内容。
+<img src="./assets/horizon.svg" width="100%" alt="A trail of light winds through a field of waves." />
 
-```mermaid
-mindmap
-  root((知识文档库))
-    光学研究
-      经典光学理论
-      现代光学技术
-      光电器件设计
-    量子力学
-      基础理论
-      量子态与测量
-      量子计算基础
-    TDDFT技术
-      理论原理
-      算法实现
-      软件使用
-    Python编程
-      科研数据处理
-      模拟程序开发
-      可视化应用
-```
+<sub>Temporarily organized matter contemplating the universe.</sub>
 
-快来开启这场知识之旅，我们一起在光学与量子的奇妙世界中并肩前行！ 
+</div>
