@@ -8,30 +8,10 @@
 
 </div>
 
-<br>
-
-#### `~/philosophy`
-
-```python
-while consciousness:
-    observe()
-    question_everything()
-    embrace_uncertainty()
-    create()
-```
-
-#### `~/principles`
-
-> Reduce the noise. Keep the signal.<br>
-> Hold every model lightly.<br>
-> Stay curious. Stay invisible.
-
-#### `~/universe`
-
-$$
-i\hbar\frac{\partial}{\partial t}|\Psi(t)\rangle
-=\hat{H}|\Psi(t)\rangle
-$$
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/field-dark.svg">
+  <img src="./assets/field.svg" width="100%" alt="Philosophy: observe, question everything, embrace uncertainty, create. Principles: reduce the noise, keep the signal. Hold every model lightly. Stay curious. Stay invisible. Universe: the time-dependent Schrödinger equation.">
+</picture>
 
 <div align="center">
 
